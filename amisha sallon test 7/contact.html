@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Amisha Beauty Salon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* --- RESET & CORE STYLES --- */
+        :root { --primary-gold: #d4af37; --primary-dark: #121212; --primary-white: #ffffff; --text-grey: #555555; --bg-light: #f9f9f9; --transition: all 0.3s ease; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Lato', sans-serif; color: var(--primary-dark); background-color: var(--primary-white); line-height: 1.8; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        a { text-decoration: none; color: inherit; }
+
+        /* --- HEADER --- */
+        header { position: fixed; top: 0; width: 100%; z-index: 1000; background: rgba(255, 255, 255, 0.95); box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .nav-container { max-width: 1400px; margin: 0 auto; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 700; color: var(--primary-dark); }
+        .logo span { color: var(--primary-gold); }
+        .nav-menu { display: flex; gap: 2rem; align-items: center; }
+        .nav-link { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; color: var(--primary-dark); }
+        .btn-book { padding: 0.8rem 2rem; background: var(--primary-dark); color: var(--primary-white); border: 1px solid var(--primary-dark); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; transition: var(--transition); cursor: pointer; }
+        .btn-book:hover { background: var(--primary-gold); border-color: var(--primary-gold); }
+
+        /* --- CONTACT LAYOUT --- */
+        .contact-hero { background: var(--primary-dark); color: var(--primary-white); padding: 8rem 5% 4rem; text-align: center; margin-top: 70px; }
+        
+        .contact-container { max-width: 1200px; margin: 4rem auto; padding: 0 5%; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
+        
+        .contact-form-wrapper { background: var(--bg-light); padding: 3rem; border-radius: 5px; }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 700; }
+        .form-control { width: 100%; padding: 1rem; border: 1px solid #ddd; border-radius: 3px; font-family: 'Lato', sans-serif; font-size: 1rem; }
+        .form-control:focus { outline: none; border-color: var(--primary-gold); }
+        .btn-submit { width: 100%; padding: 1rem; background: var(--primary-dark); color: var(--primary-white); border: none; font-size: 1rem; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: var(--transition); }
+        .btn-submit:hover { background: var(--primary-gold); }
+
+        .contact-info h2 { margin-bottom: 2rem; font-size: 2rem; }
+        .info-item { display: flex; margin-bottom: 2rem; align-items: flex-start; }
+        .info-icon { width: 50px; height: 50px; background: var(--primary-dark); color: var(--primary-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 1.5rem; font-size: 1.2rem; }
+        .info-text h3 { font-size: 1.2rem; margin-bottom: 0.3rem; }
+        .info-text p { color: var(--text-grey); }
+
+        .map-section { height: 400px; width: 100%; background: #eee; }
+        .map-section iframe { width: 100%; height: 100%; border: 0; }
+
+        /* --- FOOTER --- */
+        footer { background: var(--primary-dark); color: var(--primary-white); padding: 4rem 5% 1rem; }
+        .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; }
+        .footer-col h4 { font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--primary-gold); }
+        .social-links a { display: inline-block; width: 40px; height: 40px; background: rgba(255,255,255,0.1); text-align: center; line-height: 40px; border-radius: 50%; margin-right: 10px; color: white; }
+        .copyright { text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; margin-top: 2rem; font-size: 0.8rem; color: #888; }
+
+        @media (max-width: 768px) {
+            .contact-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AMISHA <span>BEAUTY</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link" style="color:var(--primary-gold)">Contact</a></li>
+                <li><a href="contact.html"><button class="btn-book">Book Now</button></a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="contact-hero">
+        <h1>Book an Appointment</h1>
+        <p>We would love to hear from you.</p>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-form-wrapper">
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone</label>
+                    <input type="tel" class="form-control" placeholder="(416) 123-4567" required>
+                </div>
+                <div class="form-group">
+                    <label>Service</label>
+                    <select class="form-control">
+                        <option>Haircut</option>
+                        <option>Color</option>
+                        <option>Nails</option>
+                        <option>Facial</option>
+                        <option>Waxing</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message / Date</label>
+                    <textarea class="form-control" rows="5" placeholder="Preferred date and time..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Request Appointment</button>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="info-text">
+                    <h3>Location</h3>
+                    <p>23 Westmore Dr,<br>Etobicoke, ON M9V 3Y7</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-phone"></i></div>
+                <div class="info-text">
+                    <h3>Phone</h3>
+                    <p>(416) 743-0828</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                <div class="info-text">
+                    <h3>Email</h3>
+                    <p>info@amishabeauty.com</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <div class="info-icon"><i class="fas fa-clock"></i></div>
+                <div class="info-text">
+                    <h3>Hours</h3>
+                    <p>Mon: Closed<br>Tue - Sat: 10am - 7pm<br>Sun: 11am - 5pm</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="map-section">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2883.526904138868!2d-79.583785684366!3d43.7405579791197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b380d5c5b2b1b%3A0x5a7f2e3d1b2e5f6c!2s23%20Westmore%20Dr%2C%20Etobicoke%2C%20ON%20M9V%203Y7!5e0!3m2!1sen!2sca!4v1634567890123!5m2!1sen!2sca" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Amisha Beauty Salon</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Location</h4>
+                <p>23 Westmore Dr,<br>Etobicoke, ON M9V 3Y7</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>(416) 743-0828</p>
+            </div>
+            <div class="footer-col">
+                <h4>Hours</h4>
+                <p>Mon: Closed<br>Tue-Sat: 10am - 7pm</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2023 Amisha Beauty Salon. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Form Validation
+        const form = document.getElementById('bookingForm');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = document.querySelector('.btn-submit');
+            const originalText = btn.innerText;
+            
+            btn.innerText = 'Sending...';
+            btn.style.background = '#ccc';
+            
+            setTimeout(() => {
+                alert('Thank you! Your appointment request has been sent. We will call you shortly to confirm.');
+                form.reset();
+                btn.innerText = originalText;
+                btn.style.background = 'var(--primary-dark)';
+            }, 1500);
+        });
+
+        // Input formatting (Simple phone example)
+        const phoneInput = document.querySelector('input[type="tel"]');
+        phoneInput.addEventListener('input', function (e) {
+            var x = e.target.value.replace(/\D/g, '').match(/(\d{0,3})(\d{0,3})(\d{0,4})/);
+            e.target.value = !x[2] ? x[1] : '(' + x[1] + ') ' + x[2] + (x[3] ? '-' + x[3] : '');
+        });
+    </script>
+</body>
+</html>

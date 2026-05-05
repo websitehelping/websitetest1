@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Amisha Beauty Salon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* --- RESET & CORE STYLES --- */
+        :root { --primary-gold: #d4af37; --primary-dark: #121212; --primary-white: #ffffff; --text-grey: #555555; --bg-light: #f9f9f9; --transition: all 0.3s ease; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Lato', sans-serif; color: var(--primary-dark); line-height: 1.8; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+        a { text-decoration: none; color: inherit; }
+
+        /* --- HEADER --- */
+        header { position: fixed; top: 0; width: 100%; z-index: 1000; background: rgba(255, 255, 255, 0.95); box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .nav-container { max-width: 1400px; margin: 0 auto; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 700; color: var(--primary-dark); }
+        .logo span { color: var(--primary-gold); }
+        .nav-menu { display: flex; gap: 2rem; align-items: center; }
+        .nav-link { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; color: var(--primary-dark); }
+        .btn-book { padding: 0.8rem 2rem; background: var(--primary-dark); color: var(--primary-white); border: 1px solid var(--primary-dark); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; transition: var(--transition); cursor: pointer; }
+        .btn-book:hover { background: var(--primary-gold); border-color: var(--primary-gold); }
+
+        /* --- HERO --- */
+        .about-hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80'); background-size: cover; height: 400px; display: flex; align-items: center; justify-content: center; color: var(--primary-white); text-align: center; margin-top: 70px; }
+        .about-hero h1 { font-size: 3.5rem; }
+
+        /* --- CONTENT --- */
+        .container { max-width: 1000px; margin: 5rem auto; padding: 0 5%; }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .about-text h2 { font-size: 2.5rem; margin-bottom: 1.5rem; }
+        .about-text p { margin-bottom: 1.5rem; color: var(--text-grey); }
+        .about-img img { width: 100%; border-radius: 5px; box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        
+        /* --- TEAM --- */
+        .team-section { background: var(--bg-light); padding: 5rem 5%; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; }
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+        .team-card { background: var(--primary-white); padding: 2rem; text-align: center; border-bottom: 3px solid var(--primary-gold); transition: var(--transition); }
+        .team-card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .team-img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin: 0 auto 1.5rem; border: 3px solid var(--primary-gold); }
+        .team-name { font-size: 1.3rem; margin-bottom: 0.5rem; }
+        .team-role { color: var(--primary-gold); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; font-weight: 700; margin-bottom: 1rem; }
+
+        /* --- FOOTER --- */
+        footer { background: var(--primary-dark); color: var(--primary-white); padding: 4rem 5% 1rem; }
+        .footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; }
+        .footer-col h4 { font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--primary-gold); }
+        .social-links a { display: inline-block; width: 40px; height: 40px; background: rgba(255,255,255,0.1); text-align: center; line-height: 40px; border-radius: 50%; margin-right: 10px; color: white; }
+        .copyright { text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; margin-top: 2rem; font-size: 0.8rem; color: #888; }
+
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .about-hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">AMISHA <span>BEAUTY</span></a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="about.html" class="nav-link" style="color:var(--primary-gold)">About</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="contact.html"><button class="btn-book">Book Now</button></a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="about-hero">
+        <h1>Our Story</h1>
+    </div>
+
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2>Defining Beauty in Etobicoke</h2>
+                <p>Welcome to Amisha Beauty Salon, where elegance meets expertise. Located at 23 Westmore Dr, we have been proudly serving the Etobicoke community for years, providing top-tier hair, nail, and skin services.</p>
+                <p>Our philosophy is simple: every client deserves to feel like royalty. We combine modern techniques with a relaxing atmosphere to ensure your visit is an escape from the everyday hustle.</p>
+                <p>Whether you are here for a quick eyebrow threading or a full bridal makeover, our friendly staff is dedicated to exceeding your expectations. Come experience the difference at Amisha Beauty Salon.</p>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Salon Interior">
+            </div>
+        </div>
+    </div>
+
+    <section class="team-section">
+        <h2 class="section-title">Meet Our Experts</h2>
+        <div class="team-grid">
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Amisha" class="team-img">
+                <h3 class="team-name">Amisha</h3>
+                <p class="team-role">Founder & Lead Stylist</p>
+                <p>With over 10 years of experience, Amisha specializes in precision cuts and vibrant color transformations.</p>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Nail Expert" class="team-img">
+                <h3 class="team-name">Simran</h3>
+                <p class="team-role">Nail Technician</p>
+                <p>Known for her steady hands and creative nail art designs, Simran ensures your nails are perfectly polished.</p>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Esthetician" class="team-img">
+                <h3 class="team-name">Harpreet</h3>
+                <p class="team-role">Esthetician</p>
+                <p>Expert in threading and facials, Harpreet helps you achieve that natural, healthy glow.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Amisha Beauty Salon</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Location</h4>
+                <p>23 Westmore Dr,<br>Etobicoke, ON M9V 3Y7</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>(416) 743-0828</p>
+            </div>
+            <div class="footer-col">
+                <h4>Hours</h4>
+                <p>Mon: Closed<br>Tue-Sat: 10am - 7pm</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2023 Amisha Beauty Salon. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Dynamic year update
+        document.querySelector('.copyright').innerHTML += " " + new Date().getFullYear();
+
+        // Team hover effect log
+        const teamCards = document.querySelectorAll('.team-card');
+        teamCards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                console.log("Hovering over team member");
+            });
+        });
+
+        // Lazy loading placeholder logic
+        const images = document.querySelectorAll('img');
+        images.forEach(img => {
+            img.addEventListener('load', () => {
+                img.style.opacity = 1;
+            });
+        });
+    </script>
+</body>
+</html>
